@@ -81,14 +81,33 @@ This solution follows a multi-layered architecture designed for maintainability,
 
 ## 🏃 Getting Started
 
-### 1. Clone the Repository
+### Option 1: Docker (Fastest) 🐳
+
+Run everything with a single command:
+
+```bash
+docker-compose up -d --build
+```
+
+This starts:
+- **MongoDB** on `localhost:27017`
+- **Mongo Express** on `http://localhost:8082` (admin/admin123)
+- **API** on `http://localhost:5000` and `https://localhost:5001`
+
+📖 **See [DOCKER.md](DOCKER.md) for detailed Docker documentation**
+
+---
+
+### Option 2: Local Development
+
+#### 1. Clone the Repository
 
 ```bash
 git clone <repository-url>
 cd back
 ```
 
-### 2. Start MongoDB with Docker
+#### 2. Start MongoDB with Docker
 
 ```bash
 docker-compose up -d mongodb mongo-express
@@ -96,13 +115,13 @@ docker-compose up -d mongodb mongo-express
 
 This starts:
 - **MongoDB** on `localhost:27017`
-- **Mongo Express** (web UI) on `http://localhost:8081`
+- **Mongo Express** (web UI) on `http://localhost:8082`
   - Username: `admin`
   - Password: `admin123`
 
-### 3. Run the API
+#### 3. Run the API
 
-#### Option A: Using PowerShell Script (Recommended)
+##### Option A: Using PowerShell Script (Recommended)
 
 ```powershell
 .\scripts\dev.ps1
