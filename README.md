@@ -337,8 +337,8 @@ Log levels configurable in `appsettings.json`.
 4. Update documentation for API changes
 
 ## 📄 License
+This project is part of the Real Estate Management System.
 
-[Your License Here]
 
 ## 🆘 Support
 
